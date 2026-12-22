@@ -1,0 +1,18 @@
+{
+  "name": "usb-kvm-mcp",
+  "version": "1.0.0",
+  "description": "SuperKVM MCP API for HID and timed media capture",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node -e \"console.log('MCP is mounted by the SuperKVM web server at /mcp')\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.2"
+  }
+}
